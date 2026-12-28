@@ -1,0 +1,20 @@
+# .NET & Godot build outputs
+bin/
+obj/
+.godot/
+.vs/
+.idea/
+*.user
+*.suo
+*.cache
+*.log
+mono_crash.*.json
+
+# Temporary downloaded assets cache
+Tools/_cache/
+
+# Exports & raw asset archives
+Builds/
+Assets/Downloads/*.zip
+*.crdownload
+*.tmp

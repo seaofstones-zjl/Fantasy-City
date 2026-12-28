@@ -1,0 +1,72 @@
+[
+  {
+    "day": 1,
+    "prepSeconds": 180,
+    "isBloodMoon": false,
+    "hpScale": 1.0,
+    "speedScale": 1.0,
+    "totalCount": 16,
+    "spawnIntervalSeconds": 1.35,
+    "composition": { "walker": 0.8, "runner": 0.2 }
+  },
+  {
+    "day": 2,
+    "prepSeconds": 180,
+    "isBloodMoon": false,
+    "hpScale": 1.12,
+    "speedScale": 1.04,
+    "totalCount": 22,
+    "spawnIntervalSeconds": 1.25,
+    "composition": { "walker": 0.65, "runner": 0.35 }
+  },
+  {
+    "day": 3,
+    "prepSeconds": 180,
+    "isBloodMoon": true,
+    "hpScale": 1.25,
+    "speedScale": 1.08,
+    "totalCount": 34,
+    "spawnIntervalSeconds": 1.1,
+    "composition": { "walker": 0.55, "runner": 0.25, "breacher": 0.2 }
+  },
+  {
+    "day": 6,
+    "prepSeconds": 180,
+    "isBloodMoon": true,
+    "hpScale": 1.48,
+    "speedScale": 1.12,
+    "totalCount": 48,
+    "spawnIntervalSeconds": 0.98,
+    "composition": { "walker": 0.40, "runner": 0.15, "breacher": 0.20, "screamer": 0.12, "spitter": 0.13 }
+  },
+  {
+    "day": 8,
+    "prepSeconds": 180,
+    "isBloodMoon": false,
+    "hpScale": 1.7,
+    "speedScale": 1.18,
+    "totalCount": 60,
+    "spawnIntervalSeconds": 0.88,
+    "composition": { "walker": 0.30, "breacher": 0.15, "screamer": 0.12, "spitter": 0.15, "flanker": 0.28 }
+  },
+  {
+    "day": 9,
+    "prepSeconds": 180,
+    "isBloodMoon": true,
+    "hpScale": 1.85,
+    "speedScale": 1.20,
+    "totalCount": 72,
+    "spawnIntervalSeconds": 0.82,
+    "composition": { "walker": 0.25, "breacher": 0.20, "screamer": 0.15, "spitter": 0.15, "flanker": 0.25 }
+  },
+  {
+    "day": 12,
+    "prepSeconds": 180,
+    "isBloodMoon": true,
+    "hpScale": 2.2,
+    "speedScale": 1.25,
+    "totalCount": 88,
+    "spawnIntervalSeconds": 0.72,
+    "composition": { "walker": 0.20, "breacher": 0.22, "screamer": 0.16, "spitter": 0.17, "flanker": 0.25 }
+  }
+]

@@ -1,0 +1,191 @@
+{
+  "version": 4,
+  "defaultPreset": "urban_metro_384",
+  "presets": [
+    {
+      "id": "urban_metro_384",
+      "displayName": "雨夜大都市（384×384 五大城区·分块流式）",
+      "width": 384,
+      "height": 384,
+      "cellSize": 1.5,
+      "baseCenterX": 192,
+      "baseCenterY": 192,
+      "baseClearRadius": 10,
+      "spawnMargin": 4,
+      "useProceduralUrbanLayout": true,
+      "layoutMode": "metro_384",
+      "proceduralSeed": 2026
+    },
+    {
+      "id": "urban_zomboid_120",
+      "displayName": "雨夜都市大地图（120×120 多房间住宅与商圈）",
+      "width": 120,
+      "height": 120,
+      "cellSize": 1.5,
+      "baseCenterX": 60,
+      "baseCenterY": 60,
+      "baseClearRadius": 9,
+      "spawnMargin": 3,
+      "useProceduralUrbanLayout": true,
+      "proceduralSeed": 2026
+    },
+    {
+      "id": "shelter_district_64",
+      "displayName": "雨夜都市街区（可进屋搜家具）",
+      "width": 64,
+      "height": 64,
+      "cellSize": 1.5,
+      "baseCenterX": 32,
+      "baseCenterY": 32,
+      "baseClearRadius": 8,
+      "spawnMargin": 2,
+      "roadRows": [18, 19, 20, 21, 30, 31, 32, 33, 42, 43, 44, 45],
+      "roadCols": [18, 19, 20, 21, 30, 31, 32, 33, 42, 43, 44, 45],
+      "coverBlocks": [
+        { "x": 8, "y": 8, "w": 6, "h": 5 },
+        { "x": 23, "y": 8, "w": 5, "h": 4 },
+        { "x": 36, "y": 8, "w": 5, "h": 4 },
+        { "x": 50, "y": 8, "w": 6, "h": 5 },
+        { "x": 51, "y": 23, "w": 5, "h": 5 },
+        { "x": 8, "y": 36, "w": 5, "h": 5 },
+        { "x": 8, "y": 51, "w": 6, "h": 5 },
+        { "x": 23, "y": 52, "w": 5, "h": 4 },
+        { "x": 36, "y": 52, "w": 5, "h": 4 },
+        { "x": 50, "y": 51, "w": 6, "h": 5 }
+      ],
+      "enterableBuildings": [
+        {
+          "id": "apt_nw", "name": "居民公寓 A", "theme": "apartment",
+          "x": 22, "y": 22, "w": 6, "h": 5, "indoorAmbushZombies": 1,
+          "doors": [{ "x": 25, "y": 26 }],
+          "props": [
+            { "assetId": "prop_carpet_1", "offsetX": 0.0, "offsetY": 0.2, "yawDeg": 0 },
+            { "assetId": "prop_bed_single", "offsetX": -2.4, "offsetY": -0.2, "yawDeg": 90 },
+            { "assetId": "prop_couch", "offsetX": 1.4, "offsetY": 0.4, "yawDeg": -90 },
+            { "assetId": "prop_lamp_floor", "offsetX": 2.4, "offsetY": -1.4, "yawDeg": 0 }
+          ]
+        },
+        {
+          "id": "clinic_ne", "name": "社区诊所", "theme": "clinic",
+          "x": 36, "y": 22, "w": 6, "h": 5, "indoorAmbushZombies": 1,
+          "doors": [{ "x": 38, "y": 26 }],
+          "props": [
+            { "assetId": "prop_couch_l", "offsetX": -2.1, "offsetY": 0.6, "yawDeg": 90 },
+            { "assetId": "prop_table", "offsetX": 0.3, "offsetY": -0.2, "yawDeg": 0 },
+            { "assetId": "prop_lamp_desk", "offsetX": 0.3, "offsetY": -0.2, "yawDeg": 0 },
+            { "assetId": "prop_plant", "offsetX": 2.3, "offsetY": -0.8, "yawDeg": 0 }
+          ]
+        },
+        {
+          "id": "mart_sw", "name": "街角便利店", "theme": "mart",
+          "x": 22, "y": 37, "w": 6, "h": 5, "indoorAmbushZombies": 2,
+          "doors": [{ "x": 25, "y": 37 }],
+          "props": [
+            { "assetId": "prop_sink", "offsetX": 1.6, "offsetY": -1.2, "yawDeg": 0 },
+            { "assetId": "prop_plant", "offsetX": -2.5, "offsetY": -1.4, "yawDeg": 0 },
+            { "assetId": "prop_carpet_2", "offsetX": 0.2, "offsetY": 0.0, "yawDeg": 0 }
+          ]
+        },
+        {
+          "id": "hardware_se", "name": "五金汽修店", "theme": "hardware",
+          "x": 36, "y": 37, "w": 6, "h": 5, "indoorAmbushZombies": 1,
+          "doors": [{ "x": 38, "y": 37 }],
+          "props": [
+            { "assetId": "prop_table", "offsetX": -1.2, "offsetY": -0.3, "yawDeg": 0 },
+            { "assetId": "prop_chair", "offsetX": -1.2, "offsetY": 0.8, "yawDeg": 180 },
+            { "assetId": "prop_oven", "offsetX": 2.2, "offsetY": -0.4, "yawDeg": -90 }
+          ]
+        },
+        {
+          "id": "police_w", "name": "街区警务亭", "theme": "police",
+          "x": 11, "y": 23, "w": 6, "h": 6, "indoorAmbushZombies": 2,
+          "doors": [{ "x": 16, "y": 25 }, { "x": 16, "y": 26 }],
+          "props": [
+            { "assetId": "prop_table", "offsetX": 0.2, "offsetY": 0.0, "yawDeg": 0 },
+            { "assetId": "prop_chair", "offsetX": -0.8, "offsetY": 0.0, "yawDeg": 90 },
+            { "assetId": "prop_lamp_desk", "offsetX": 0.2, "offsetY": 0.0, "yawDeg": 0 }
+          ]
+        },
+        {
+          "id": "apt_e", "name": "居民公寓 B", "theme": "apartment",
+          "x": 47, "y": 35, "w": 6, "h": 6, "indoorAmbushZombies": 2,
+          "doors": [{ "x": 47, "y": 37 }, { "x": 47, "y": 38 }],
+          "props": [
+            { "assetId": "prop_carpet_1", "offsetX": 0.0, "offsetY": 0.0, "yawDeg": 0 },
+            { "assetId": "prop_bed_king", "offsetX": 1.6, "offsetY": -1.6, "yawDeg": -90 },
+            { "assetId": "prop_washer", "offsetX": -1.6, "offsetY": 2.0, "yawDeg": 0 },
+            { "assetId": "prop_couch", "offsetX": -0.8, "offsetY": -1.2, "yawDeg": 0 }
+          ]
+        }
+      ],
+      "initialBuildings": [
+        { "buildingId": "generator_core", "x": 32, "y": 32 },
+        { "buildingId": "workbench", "x": 29, "y": 31 },
+        { "buildingId": "searchlight", "x": 35, "y": 33 },
+        { "buildingId": "wood_barricade", "x": 28, "y": 28 },
+        { "buildingId": "wood_barricade", "x": 29, "y": 28 },
+        { "buildingId": "wood_barricade", "x": 35, "y": 28 },
+        { "buildingId": "wood_barricade", "x": 36, "y": 28 },
+        { "buildingId": "barbed_wire", "x": 31, "y": 28 },
+        { "buildingId": "barbed_wire", "x": 32, "y": 28 },
+        { "buildingId": "wood_barricade", "x": 28, "y": 36 },
+        { "buildingId": "wood_barricade", "x": 29, "y": 36 },
+        { "buildingId": "wood_barricade", "x": 35, "y": 36 },
+        { "buildingId": "wood_barricade", "x": 36, "y": 36 },
+        { "buildingId": "barbed_wire", "x": 32, "y": 36 },
+        { "buildingId": "barbed_wire", "x": 33, "y": 36 }
+      ],
+      "lootSpawns": [
+        { "tableId": "supply_crate", "x": 27, "y": 31 },
+        { "tableId": "electronics_cache", "x": 37, "y": 30 },
+        { "tableId": "wardrobe", "x": 23, "y": 23, "assetId": "furn_wardrobe", "yawDeg": 0 },
+        { "tableId": "dresser", "x": 26, "y": 23, "assetId": "furn_dresser", "yawDeg": 0 },
+        { "tableId": "dresser", "x": 23, "y": 25, "assetId": "furn_nightstand", "yawDeg": 90, "displayName": "床头柜" },
+        { "tableId": "med_cabinet", "x": 37, "y": 23, "assetId": "furn_med_cabinet", "yawDeg": 0 },
+        { "tableId": "med_cabinet", "x": 40, "y": 23, "assetId": "furn_med_cabinet", "yawDeg": 0 },
+        { "tableId": "dresser", "x": 40, "y": 25, "assetId": "furn_dresser", "yawDeg": -90 },
+        { "tableId": "store_shelf", "x": 23, "y": 40, "assetId": "furn_shelf", "yawDeg": 180 },
+        { "tableId": "store_shelf", "x": 26, "y": 40, "assetId": "furn_shelf", "yawDeg": 180 },
+        { "tableId": "fridge", "x": 23, "y": 38, "assetId": "furn_fridge", "yawDeg": 90 },
+        { "tableId": "tool_cabinet", "x": 37, "y": 40, "assetId": "furn_tool_cabinet", "yawDeg": 180 },
+        { "tableId": "tool_cabinet", "x": 40, "y": 40, "assetId": "furn_tool_cabinet", "yawDeg": 180 },
+        { "tableId": "store_shelf", "x": 40, "y": 38, "assetId": "furn_bookshelf", "yawDeg": -90, "displayName": "五金零件架" },
+        { "tableId": "gun_locker", "x": 12, "y": 24, "assetId": "furn_tool_cabinet", "yawDeg": 90 },
+        { "tableId": "gun_locker", "x": 12, "y": 27, "assetId": "furn_wardrobe", "yawDeg": 90, "displayName": "防暴装备柜" },
+        { "tableId": "wardrobe", "x": 51, "y": 36, "assetId": "furn_wardrobe", "yawDeg": -90 },
+        { "tableId": "fridge", "x": 51, "y": 39, "assetId": "furn_fridge", "yawDeg": -90, "displayName": "公寓冰箱" },
+        { "tableId": "dresser", "x": 49, "y": 39, "assetId": "furn_dresser", "yawDeg": 180 },
+        { "tableId": "ammo_box", "x": 16, "y": 19 },
+        { "tableId": "supply_crate", "x": 47, "y": 44 },
+        { "tableId": "hardware_cache", "x": 16, "y": 44 }
+      ]
+    },
+    {
+      "id": "task1_arena",
+      "displayName": "雨夜靶场（Task 1 灰盒）",
+      "width": 40,
+      "height": 40,
+      "cellSize": 1.5,
+      "baseCenterX": 20,
+      "baseCenterY": 20,
+      "baseClearRadius": 6,
+      "spawnMargin": 2,
+      "coverBlocks": [
+        { "x": 8, "y": 8, "w": 3, "h": 2 },
+        { "x": 29, "y": 8, "w": 3, "h": 2 },
+        { "x": 8, "y": 30, "w": 3, "h": 2 },
+        { "x": 29, "y": 30, "w": 3, "h": 2 },
+        { "x": 18, "y": 6, "w": 4, "h": 2 },
+        { "x": 18, "y": 32, "w": 4, "h": 2 },
+        { "x": 6, "y": 18, "w": 2, "h": 4 },
+        { "x": 32, "y": 18, "w": 2, "h": 4 },
+        { "x": 12, "y": 13, "w": 2, "h": 3 },
+        { "x": 26, "y": 13, "w": 2, "h": 3 },
+        { "x": 12, "y": 24, "w": 2, "h": 3 },
+        { "x": 26, "y": 24, "w": 2, "h": 3 },
+        { "x": 15, "y": 10, "w": 2, "h": 1 },
+        { "x": 23, "y": 29, "w": 2, "h": 1 }
+      ]
+    }
+  ]
+}

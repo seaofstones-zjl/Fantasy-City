@@ -1,0 +1,68 @@
+[
+  {
+    "id": "walker",
+    "name": "普通行尸",
+    "unlockDay": 1,
+    "maxHp": 70.0,
+    "speed": 2.6,
+    "damage": 12.0,
+    "structureDamageMultiplier": 1.0,
+    "flankWeight": 0.0,
+    "modelKey": "Zombie_Basic"
+  },
+  {
+    "id": "runner",
+    "name": "敏捷跑尸",
+    "unlockDay": 1,
+    "maxHp": 52.0,
+    "speed": 3.85,
+    "damage": 10.0,
+    "structureDamageMultiplier": 0.85,
+    "flankWeight": 1.5,
+    "modelKey": "Zombie_Runner"
+  },
+  {
+    "id": "breacher",
+    "name": "破门巨尸",
+    "unlockDay": 3,
+    "maxHp": 220.0,
+    "speed": 2.05,
+    "damage": 22.0,
+    "structureDamageMultiplier": 3.0,
+    "flankWeight": 0.0,
+    "modelKey": "Zombie_Brute"
+  },
+  {
+    "id": "flanker",
+    "name": "敏捷潜行者",
+    "unlockDay": 8,
+    "maxHp": 85.0,
+    "speed": 4.4,
+    "damage": 18.0,
+    "structureDamageMultiplier": 0.8,
+    "flankWeight": 6.5,
+    "modelKey": "Zombie_Runner"
+  },
+  {
+    "id": "screamer",
+    "name": "尖啸者",
+    "unlockDay": 6,
+    "maxHp": 95.0,
+    "speed": 2.85,
+    "damage": 14.0,
+    "structureDamageMultiplier": 1.0,
+    "flankWeight": 2.0,
+    "modelKey": "Zombie_Arm"
+  },
+  {
+    "id": "spitter",
+    "name": "吐酸者",
+    "unlockDay": 6,
+    "maxHp": 80.0,
+    "speed": 2.55,
+    "damage": 12.0,
+    "structureDamageMultiplier": 1.6,
+    "flankWeight": 3.0,
+    "modelKey": "Zombie_Basic"
+  }
+]

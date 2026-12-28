@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "tables": [
+    { "id": "supply_crate", "displayName": "补给物资箱", "scrapMin": 12, "scrapMax": 22, "partsMin": 2, "partsMax": 6, "electronicsMin": 1, "electronicsMax": 3, "ammoMin": 24, "ammoMax": 42, "medkitChance": 0.40, "molotovChance": 0.45, "decoyChance": 0.35, "antibioticChance": 0.10 },
+    { "id": "ammo_box", "displayName": "军用弹药箱", "scrapMin": 6, "scrapMax": 12, "partsMin": 3, "partsMax": 7, "electronicsMin": 0, "electronicsMax": 2, "ammoMin": 45, "ammoMax": 75, "medkitChance": 0.20, "molotovChance": 0.50, "decoyChance": 0.40, "antibioticChance": 0.0 },
+    { "id": "hardware_cache", "displayName": "五金建材箱", "scrapMin": 18, "scrapMax": 32, "partsMin": 5, "partsMax": 10, "electronicsMin": 2, "electronicsMax": 5, "ammoMin": 12, "ammoMax": 24, "medkitChance": 0.25, "molotovChance": 0.30, "decoyChance": 0.25, "antibioticChance": 0.0 },
+    { "id": "electronics_cache", "displayName": "电子元件箱", "scrapMin": 8, "scrapMax": 16, "partsMin": 4, "partsMax": 8, "electronicsMin": 4, "electronicsMax": 8, "ammoMin": 12, "ammoMax": 24, "medkitChance": 0.30, "molotovChance": 0.25, "decoyChance": 0.45, "antibioticChance": 0.0 },
+    { "id": "wardrobe", "displayName": "居民衣柜", "scrapMin": 10, "scrapMax": 18, "partsMin": 2, "partsMax": 5, "electronicsMin": 0, "electronicsMax": 2, "ammoMin": 14, "ammoMax": 28, "medkitChance": 0.45, "molotovChance": 0.20, "decoyChance": 0.35, "antibioticChance": 0.20 },
+    { "id": "dresser", "displayName": "五斗抽屉柜", "scrapMin": 8, "scrapMax": 16, "partsMin": 2, "partsMax": 6, "electronicsMin": 1, "electronicsMax": 3, "ammoMin": 12, "ammoMax": 26, "medkitChance": 0.35, "molotovChance": 0.25, "decoyChance": 0.35, "antibioticChance": 0.20 },
+    { "id": "fridge", "displayName": "便利店冰箱", "scrapMin": 6, "scrapMax": 12, "partsMin": 2, "partsMax": 5, "electronicsMin": 1, "electronicsMax": 2, "ammoMin": 6, "ammoMax": 16, "medkitChance": 0.65, "molotovChance": 0.55, "decoyChance": 0.20, "antibioticChance": 0.25 },
+    { "id": "store_shelf", "displayName": "超市货架", "scrapMin": 12, "scrapMax": 22, "partsMin": 3, "partsMax": 7, "electronicsMin": 1, "electronicsMax": 3, "ammoMin": 18, "ammoMax": 36, "medkitChance": 0.40, "molotovChance": 0.45, "decoyChance": 0.40, "antibioticChance": 0.10 },
+    { "id": "med_cabinet", "displayName": "诊所医药柜", "scrapMin": 4, "scrapMax": 10, "partsMin": 1, "partsMax": 3, "electronicsMin": 1, "electronicsMax": 3, "ammoMin": 6, "ammoMax": 14, "medkitChance": 0.85, "molotovChance": 0.15, "decoyChance": 0.15, "antibioticChance": 0.65 },
+    { "id": "tool_cabinet", "displayName": "五金工具柜", "scrapMin": 22, "scrapMax": 38, "partsMin": 7, "partsMax": 14, "electronicsMin": 3, "electronicsMax": 7, "ammoMin": 10, "ammoMax": 24, "medkitChance": 0.20, "molotovChance": 0.40, "decoyChance": 0.30, "antibioticChance": 0.0 },
+    { "id": "gun_locker", "displayName": "警用装备柜", "scrapMin": 10, "scrapMax": 18, "partsMin": 6, "partsMax": 12, "electronicsMin": 2, "electronicsMax": 5, "ammoMin": 50, "ammoMax": 85, "medkitChance": 0.35, "molotovChance": 0.55, "decoyChance": 0.55, "antibioticChance": 0.15 }
+  ]
+}
